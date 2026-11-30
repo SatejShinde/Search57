@@ -1,1 +1,34 @@
-{}
+{
+  "cf5251076c318e560d9ec1c848e6c58893030d68700f5b4ac215a0dbd2ef2dff": {
+    "record": {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+      "location": "Markham, ON, CA",
+      "platform": "eightfold",
+      "ats_id": "3100171",
+      "requisition_id": "",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446722433802"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Qualcomm",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "qualcomm"
+      },
+      "job": {
+        "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+        "company": "Qualcomm",
+        "ats_type": "eightfold",
+        "ats_id": "3100171",
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722433802",
+        "location": "Markham, ON, CA",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-11-30T21:11:29.097418Z",
+    "first_pending_at": 1796073089.0974364,
+    "last_progress_at": 1796073089.0974364,
+    "attempts_without_progress": 0
+  }
+}
