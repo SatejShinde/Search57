@@ -1,1 +1,31 @@
-{}
+{
+  "s57_a8554c59caeda300378d9747e008530b": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2029120",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398589443"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Hardware Applications Engineering Intern, Physical AI – Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2029120",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398589443",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
