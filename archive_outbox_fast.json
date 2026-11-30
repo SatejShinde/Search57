@@ -1,1 +1,34 @@
-{}
+{
+  "d4f0b6a43e2a3686e630e68d5266a4b7943769348d38f86a20fd4d95b1d296aa": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Retail Intelligence Marketing Intern, Retail Marketing - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2030619",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399031621"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Retail Intelligence Marketing Intern, Retail Marketing - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2030619",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399031621",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-11-30T19:41:16.082038Z",
+    "first_pending_at": 1796067676.0820506,
+    "last_progress_at": 1796067676.0820506,
+    "attempts_without_progress": 0
+  }
+}
