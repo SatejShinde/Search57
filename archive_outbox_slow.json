@@ -1,1 +1,177 @@
-{}
+{
+  "89f27b1af532030637cca4789c1bbaac3439789f5461f9ece63c62bc24c8b758": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Product Design: Internship Opportunities for University Students",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200057343",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557004807"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Product Design: Internship Opportunities for University Students",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200057343",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557004807",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T08:31:28.126195Z",
+    "first_pending_at": 1796113888.1262076,
+    "last_progress_at": 1796113888.1262076,
+    "attempts_without_progress": 0
+  },
+  "5b491c12c1ae0b5a9ac2f6183983d58dcfb6416ad6e739802d4d03ecd163b13a": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200042196",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393556922923"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200042196",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393556922923",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T08:31:28.662160Z",
+    "first_pending_at": 1796113888.6621766,
+    "last_progress_at": 1796113888.6621766,
+    "attempts_without_progress": 0
+  },
+  "6e453cec91b67e496ee0ecf4579e5434ed09d5bd4638177a328674ff5388ab06": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200042195",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393556922922"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200042195",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393556922922",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T08:31:29.163262Z",
+    "first_pending_at": 1796113889.1632814,
+    "last_progress_at": 1796113889.1632814,
+    "attempts_without_progress": 0
+  },
+  "0a057528ced0c2ba47f3bedc65670852056083d8a0ddd4d36e39221220097557": {
+    "record": {
+      "company": "Microsoft",
+      "title": "UX Engineer: Intern Opportunities for University Students",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200068432",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557078228"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "UX Engineer: Intern Opportunities for University Students",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200068432",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557078228",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T08:31:29.646148Z",
+    "first_pending_at": 1796113889.6461606,
+    "last_progress_at": 1796113889.6461606,
+    "attempts_without_progress": 0
+  },
+  "b6953b453fd83ba3d0ee6269c24685a732bf39609a65993c00c8a79bd7307903": {
+    "record": {
+      "company": "Microsoft",
+      "title": "UX Research: Intern Opportunities for University Students",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200068431",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557078227"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "UX Research: Intern Opportunities for University Students",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200068431",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557078227",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T08:31:30.141101Z",
+    "first_pending_at": 1796113890.141115,
+    "last_progress_at": 1796113890.141115,
+    "attempts_without_progress": 0
+  }
+}
