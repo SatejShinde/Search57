@@ -1,1 +1,41 @@
-{}
+{
+  "8606fd76c293a687404ce89a8be4caee3223efc3973c7bb30e5fbcfd9037fdc2": {
+    "record": {
+      "company": "Texas Instruments",
+      "title": "Digital Design Verification Engineering Intern",
+      "location": "Santa Clara, CA, United States",
+      "platform": "oracle",
+      "ats_id": "edbz.fa.us2.oraclecloud.com:25019665",
+      "requisition_id": "",
+      "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25019665",
+      "direct_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019665"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Texas Instruments",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
+      },
+      "job": {
+        "title": "Digital Design Verification Engineering Intern",
+        "company": "Texas Instruments",
+        "ats_type": "oracle",
+        "ats_id": "edbz.fa.us2.oraclecloud.com:25019665",
+        "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25019665",
+        "location": "Santa Clara, CA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T19:34:19.614696Z",
+    "first_pending_at": 1796153659.6147158,
+    "last_progress_at": 1796153659.6442685,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "Nc6JWsTrnAhU+azg",
+      "tag": "XSdtLwyQOjoHRYfbhRzvLg==",
+      "ciphertext": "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"
+    }
+  }
+}
