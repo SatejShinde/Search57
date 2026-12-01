@@ -1,1 +1,31 @@
-{}
+{
+  "s57_b33d616333d49d450667c855710dbadf": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Deep Learning Applied Research Intern – Summer 2027",
+      "location": "Toronto, ON, CA",
+      "platform": "eightfold",
+      "ats_id": "JR2029214",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398639895"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Deep Learning Applied Research Intern – Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2029214",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398639895",
+      "location": "Toronto, ON, CA",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
