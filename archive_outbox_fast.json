@@ -1,1 +1,66 @@
-{}
+{
+  "387a99d0105ecdcc9a0c7efa5f7c8803a7f2d738490d01593784170561e904ba": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2029332",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398589438"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2029332",
+        "url": "https://nvidia.eightfold.ai/careers/job/893398589438",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T04:41:23.806845Z",
+    "first_pending_at": 1796100083.8068583,
+    "last_progress_at": 1796100083.8068583,
+    "attempts_without_progress": 0
+  },
+  "c1c4447f182c226915919401395e8e899857cbd274946fb798f255f97bdfe172": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Business Operations Innovation Intern, Software and Services Operations – 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2029794",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398848648"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Business Operations Innovation Intern, Software and Services Operations – 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2029794",
+        "url": "https://nvidia.eightfold.ai/careers/job/893398848648",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T04:41:24.467212Z",
+    "first_pending_at": 1796100084.467229,
+    "last_progress_at": 1796100084.467229,
+    "attempts_without_progress": 0
+  }
+}
