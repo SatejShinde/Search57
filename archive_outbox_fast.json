@@ -1,1 +1,35 @@
-{}
+{
+  "8606fd76c293a687404ce89a8be4caee3223efc3973c7bb30e5fbcfd9037fdc2": {
+    "record": {
+      "company": "Texas Instruments",
+      "title": "Digital Design Verification Engineering Intern",
+      "location": "Santa Clara, CA, United States",
+      "platform": "oracle",
+      "ats_id": "edbz.fa.us2.oraclecloud.com:25019665",
+      "requisition_id": "",
+      "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25019665",
+      "direct_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019665"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Texas Instruments",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
+      },
+      "job": {
+        "title": "Digital Design Verification Engineering Intern",
+        "company": "Texas Instruments",
+        "ats_type": "oracle",
+        "ats_id": "edbz.fa.us2.oraclecloud.com:25019665",
+        "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25019665",
+        "location": "Santa Clara, CA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T19:32:35.928024Z",
+    "first_pending_at": 1796153555.9280376,
+    "last_progress_at": 1796153555.9280376,
+    "attempts_without_progress": 0
+  }
+}
