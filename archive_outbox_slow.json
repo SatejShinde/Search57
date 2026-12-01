@@ -1,1 +1,37 @@
-{}
+{
+  "7ba483a9716af0d9da29f4683fcb057ddc4e950e722d3098ce28b88f2ac59f07": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200042197",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393556922929"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200042197",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393556922929",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T08:02:03.332982Z",
+    "first_pending_at": 1796112123.3329997,
+    "last_progress_at": 1796112123.3329997,
+    "attempts_without_progress": 0
+  }
+}
