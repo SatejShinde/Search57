@@ -1,1 +1,37 @@
-{}
+{
+  "0c4d64b0ff725cc2d7590d37a1129ebd8e3d1e6a63e3ff6428c6da14714d31b3": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Senior Program Manager, Intern Program Innovation",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200068082",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557075895"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Senior Program Manager, Intern Program Innovation",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200068082",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557075895",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T17:31:30.463970Z",
+    "first_pending_at": 1796146290.4639878,
+    "last_progress_at": 1796146290.4639878,
+    "attempts_without_progress": 0
+  }
+}
