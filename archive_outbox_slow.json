@@ -1,1 +1,37 @@
-{}
+{
+  "f2a48aee4d8208014e726725c2760f0327341b0dd4b9b48f2f161cbd6e89b921": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - Mind Gliders",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200069365",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557109739"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - Mind Gliders",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200069365",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557109739",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-01T19:31:29.337441Z",
+    "first_pending_at": 1796153489.3374565,
+    "last_progress_at": 1796153489.3374565,
+    "attempts_without_progress": 0
+  }
+}
