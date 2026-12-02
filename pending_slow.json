@@ -1,1 +1,34 @@
-{}
+{
+  "s57_f609313fed4fd8be993ec6eceb633e0d": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Critical Environment Technician Intern",
+      "location": "Middenmeer, NH, NL",
+      "platform": "eightfold",
+      "ats_id": "200065269",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557053171"
+    },
+    "company": {
+      "name": "Microsoft",
+      "tier": "slow",
+      "platform": "eightfold",
+      "slug": "microsoft",
+      "base_url": "https://apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "job_url_host": "https://jobs.careers.microsoft.com"
+    },
+    "job": {
+      "title": "Critical Environment Technician Intern",
+      "company": "Microsoft",
+      "ats_type": "eightfold",
+      "ats_id": "200065269",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557053171",
+      "location": "Middenmeer, NH, NL",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
