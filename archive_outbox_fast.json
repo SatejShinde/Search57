@@ -1,1 +1,41 @@
-{}
+{
+  "99224c432a17d066532d3402c867c96a943ffebda8b26ceee55191cc03200db9": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Strategic Planning MBA Intern (Houston or Muncie)",
+      "location": "Muncie, IN, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:160508",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#160508",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160508"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Strategic Planning MBA Intern (Houston or Muncie)",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:160508",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#160508",
+        "location": "Muncie, IN, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-02T01:34:39.275194Z",
+    "first_pending_at": 1796175279.2752125,
+    "last_progress_at": 1796175279.3146925,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "lyWoUsjhqLI3NUTK",
+      "tag": "VdW+UMYrUPrXBg9NvJZfGw==",
+      "ciphertext": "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"
+    }
+  }
+}
