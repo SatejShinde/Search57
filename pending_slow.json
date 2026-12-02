@@ -1,1 +1,68 @@
-{}
+{
+  "s57_c913f17e71a7e54aea638df83627a857": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Business Program Management INTERN",
+      "location": "Schiphol, NH, NL",
+      "platform": "eightfold",
+      "ats_id": "200069425",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557111282"
+    },
+    "company": {
+      "name": "Microsoft",
+      "tier": "slow",
+      "platform": "eightfold",
+      "slug": "microsoft",
+      "base_url": "https://apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "job_url_host": "https://jobs.careers.microsoft.com"
+    },
+    "job": {
+      "title": "Business Program Management INTERN",
+      "company": "Microsoft",
+      "ats_type": "eightfold",
+      "ats_id": "200069425",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557111282",
+      "location": "Schiphol, NH, NL",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_b14008239a6393679b4a15f68880510f": {
+    "record": {
+      "company": "Amazon",
+      "title": "2027 Data Center Engineering Operations Technician Intern,  Data Center Engineering Operations",
+      "location": "Paris, Ile-de-France, FRA",
+      "platform": "amazon",
+      "ats_id": "10618961",
+      "requisition_id": "10618961",
+      "url": "https://www.amazon.jobs/en/jobs/10618961"
+    },
+    "company": {
+      "name": "Amazon",
+      "tier": "slow",
+      "platform": "amazon"
+    },
+    "job": {
+      "title": "2027 Data Center Engineering Operations Technician Intern,  Data Center Engineering Operations",
+      "company": "Amazon",
+      "ats_type": "amazon",
+      "ats_id": "10618961",
+      "url": "https://www.amazon.jobs/en/jobs/10618961",
+      "location": "Paris, Ile-de-France, FRA",
+      "requisition_id": "10618961"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "4r4tsBEa7ESFIMxa",
+      "tag": "UX0gFClWuR6RrdcG+O3Fcg==",
+      "ciphertext": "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"
+    }
+  }
+}
