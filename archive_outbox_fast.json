@@ -1,1 +1,40 @@
-{}
+{
+  "05e63882054cf24b50f726732671c4a5ab667a4239ebc0e2dd306266bbfa225d": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineering Intern - Summer 2027",
+      "location": "Toronto, ON, CA",
+      "platform": "eightfold",
+      "ats_id": "JR2028999",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398544190"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Deep Learning Software Engineering Intern - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2028999",
+        "url": "https://nvidia.eightfold.ai/careers/job/893398544190",
+        "location": "Toronto, ON, CA",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-02T04:54:16.663516Z",
+    "first_pending_at": 1796187256.6635377,
+    "last_progress_at": 1796187256.7120805,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "uSFCKGGRfZZi2Q+o",
+      "tag": "cMAefcZR1itIGB9HGT7cMQ==",
+      "ciphertext": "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"
+    }
+  }
+}
