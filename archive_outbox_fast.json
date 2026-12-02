@@ -1,1 +1,41 @@
-{}
+{
+  "4a779abded1cdb8219cf53b87903db3dd11bcbb8db3779264fca55b9bc01483b": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Chemical Engineering Intern (Master's Level)",
+      "location": "Allentown, PA, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:158483",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#158483",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158483"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Chemical Engineering Intern (Master's Level)",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:158483",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#158483",
+        "location": "Allentown, PA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-02T01:12:33.671000Z",
+    "first_pending_at": 1796173953.671016,
+    "last_progress_at": 1796173953.8264701,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "c64tfNhFC0aunVAS",
+      "tag": "ePwR4Mgik50h0F4W9Tp1+w==",
+      "ciphertext": "Z/v01vFH3iy3HCyg5WjmbmyhGvztZ7/CUeLblAb0FWSg14w/Maf/2G2jeqNHSItCNHyrTiOCNiyla0W/BufbXUsgs4W3pSWn9qcr4LudsJh9rD0Va9/jyqG7/FqtlTXV6iZ+V1NEG2wF2XFHYVuQq2VsCp+9A5u3luiq6lSQabCd40EtN2A9qeLQ/tPWn391Ne+lLCFQJLxloqSq1+VVGm9oAl0zkvo0arlIgKFplQHpsiClmDm3BQkg5ibGFt6JE5Unatnyq6K0GPkeORMlJ9eH63FtUeTygutocPjvMiFK+pmhh+Yj6LPJPNbc+KuGiWNQUCLrCkzlc3A/nGBQwQsIVZ2gWlLPXTfnrG/G2XKiioMp3UNhEZMyKtkD07uoG4WxhjBAScgPxnmKfU4Zm78PSzN8ai46QPvgoNfikZ8gGxYQyeTMRvwBhM/7m2TVx57f52s3W4PR69rTPcsoKeNcV0b4GVFKJ7yr6fH6VPiA"
+    }
+  }
+}
