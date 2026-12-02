@@ -1,1 +1,31 @@
-{}
+{
+  "s57_467ab2aa917a0f68894208b515cdbaf1": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+      "location": "Toronto, ON, CA",
+      "platform": "eightfold",
+      "ats_id": "JR2030447",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398919683"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2030447",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398919683",
+      "location": "Toronto, ON, CA",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
