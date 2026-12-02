@@ -1,1 +1,38 @@
-{}
+{
+  "s57_17bf0ace7cdbfd0ea0aac589fe4e41a0": {
+    "record": {
+      "company": "Emerson Electric",
+      "title": "Hardware Engineering Intern - Digital",
+      "location": "Austin, TX, United States",
+      "platform": "oracle",
+      "ats_id": "hdjq.fa.us2.oraclecloud.com:26008993",
+      "requisition_id": "",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1#26008993",
+      "direct_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993"
+    },
+    "company": {
+      "name": "Emerson Electric",
+      "tier": "fast",
+      "platform": "oracle",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
+    },
+    "job": {
+      "title": "Hardware Engineering Intern - Digital",
+      "company": "Emerson Electric",
+      "ats_type": "oracle",
+      "ats_id": "hdjq.fa.us2.oraclecloud.com:26008993",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1#26008993",
+      "location": "Austin, TX, United States",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "E5/1G2OhN9spuaz8",
+      "tag": "PQtL27/hCcrgiOi1Fm27Eg==",
+      "ciphertext": "6kWUdjmK6GlEg+TI+ANyhsPOPR7R3qhoCl8TED/2n1oJU+nmM+ph/KwoXqvB6k9YFIs2UhE4IdmgDRXy7z7YPBHazhIkwaYF96ezfhhBtXMAbgdjToQuDOe4m1BQvmV4xi6X6fxckxGnEPD0Mg2atf62gTHKcO8I4QqnX59Lqn8m4vSStN7Qf5zib2z7BX3qUjKDwD7RHGAEICHjDZJ4PhTt12spBLv0TDN0R5d3fay2EnoGG4LHu2ojfakgLUrh9SS++/Jp6KEf9+NdYQyPEADJgapa7Wyl5qDHvwEtskd1xP5L052pHQJ9BPDK/SmqD6oF6Yet0UoSf4+novQnVBItEysUpo0t+pKEDAqzDTWTJZTkUG2Pe0ZqjT9l13stdEuuCWstAjm5rAQJjabTK73Hx2oKwTm7CT4kzsaj4zNK6HBWprPXR2c+5SPu9ptB9NEpqHnJ28k5ITd8rHjz0SgeGCdFAC2UMLJ/U8b5RQvrinEJXd0OOCuNlZvQSz837hOymgmOWAZ9FmYH4mL/yOt2n7VLlkdzO4/qFRq5cmuThVrktjPxkMC0nT9YdXSwetCukpCbj5BQn5QvtDK9v8udGwQc9FBxHOgLcvUmDy+8E3QORWQIkRHbQRg3VZ14zDDGk5Z8TbUNp4Wa9aqi0J3EILhZzcgGwbbqG65iax/uh8F0JUwx6kfBKm89LgQkNWNtCg/PY5NFgHMP+J51vJ9Nl8YKIMuyas4qijL5x38fH1qiV/Jx8K4+Qv7oFmtC+Kg6hP1cTypyzUXTsWAQxng+eZbS7XHCIf9+og=="
+    }
+  }
+}
