@@ -1,1 +1,35 @@
-{}
+{
+  "4d92c2760820ba7a87a3ba122a82060b538d896c41957172ece871562b20f946": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Intern Strategic Sourcing Specialist",
+      "location": "Charlotte, NC, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:156774",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#156774",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156774"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Intern Strategic Sourcing Specialist",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:156774",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#156774",
+        "location": "Charlotte, NC, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-03T02:03:01.836228Z",
+    "first_pending_at": 1796263381.8362403,
+    "last_progress_at": 1796263381.8362403,
+    "attempts_without_progress": 0
+  }
+}
