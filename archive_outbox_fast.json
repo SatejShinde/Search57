@@ -1,1 +1,35 @@
-{}
+{
+  "07b9df77aba04a17e56433ccb833f24bf64f0329902a2730835bdd93ba271faf": {
+    "record": {
+      "company": "Texas Instruments",
+      "title": "Product/Test Engineer Intern - ATD",
+      "location": "Dallas, TX, United States",
+      "platform": "oracle",
+      "ats_id": "edbz.fa.us2.oraclecloud.com:25016016",
+      "requisition_id": "",
+      "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25016016",
+      "direct_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Texas Instruments",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
+      },
+      "job": {
+        "title": "Product/Test Engineer Intern - ATD",
+        "company": "Texas Instruments",
+        "ats_type": "oracle",
+        "ats_id": "edbz.fa.us2.oraclecloud.com:25016016",
+        "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25016016",
+        "location": "Dallas, TX, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-03T15:22:11.767741Z",
+    "first_pending_at": 1796311331.7677548,
+    "last_progress_at": 1796311331.7677548,
+    "attempts_without_progress": 0
+  }
+}
