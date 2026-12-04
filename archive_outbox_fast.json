@@ -1,1 +1,41 @@
-{}
+{
+  "820abf08c35f561630373dca62b65e3f9d6cf04353893798cc5653d1d1555f5b": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Full Stack Data Engineer (Masters Coop)",
+      "location": "Atlanta, GA, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159301",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159301",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Full Stack Data Engineer (Masters Coop)",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159301",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159301",
+        "location": "Atlanta, GA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-04T18:12:31.914098Z",
+    "first_pending_at": 1796407951.9141119,
+    "last_progress_at": 1796407952.0411491,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "qtjbkGzr5Xr0dObW",
+      "tag": "qSGVQHN8kfiQoxtE+6xMyg==",
+      "ciphertext": "Z7fPgvt0AjgyCZgBBjOQHL77kvJqLHHOahDgCzp7HrrrfelyZ+SQzs8YO8jLZ7ClAN9JbTD/bfVAgNUgraCPNzSQDEMt72mQsaxvCX2HJRtIxl4W3wVzfcDIx25QNmMtR6rr9sZGKtEN+U8ksDSyWZLulUoZGODX4EMmCmF4l90FG52z5Khj628Y5NixYRepzTfdCwIUVPLU0fbRxO9+oXm1A4BouSU9lQfCTF+gB4K2NLxITa93PDdiGiK7+t2mPlrnrMFk83O0u92wIIe7aS29Ygz0QXvEyn3zRKNnEloLZIAoWqewKvOeYmtiJPRJ0hUJDUbAwkq4dPdq+wqQYnxPrEHgfWVtGcbo9XwiUWVHVjoAXRMBTsD9cU1upS0btw=="
+    }
+  }
+}
