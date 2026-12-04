@@ -1,1 +1,41 @@
-{}
+{
+  "820abf08c35f561630373dca62b65e3f9d6cf04353893798cc5653d1d1555f5b": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Full Stack Data Engineer (Masters Coop)",
+      "location": "Atlanta, GA, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159301",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159301",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Full Stack Data Engineer (Masters Coop)",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159301",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159301",
+        "location": "Atlanta, GA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-04T18:14:00.898464Z",
+    "first_pending_at": 1796408040.8984864,
+    "last_progress_at": 1796408040.930523,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "NWK6Ln3GJ74b5EZf",
+      "tag": "LEW2exJ0eNlIPc/CI1awow==",
+      "ciphertext": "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"
+    }
+  }
+}
