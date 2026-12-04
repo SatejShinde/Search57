@@ -1,1 +1,36 @@
-{}
+{
+  "s57_abe7a58823ae4bada817c57ea64ab34e": {
+    "record": {
+      "company": "Amazon",
+      "title": "Amazon Internship Program 2027 | Operations SUMARÉ (SP)",
+      "location": "Rio de Janeiro, Rio de Janeiro, BRA",
+      "platform": "amazon",
+      "ats_id": "10621271",
+      "requisition_id": "10621271",
+      "url": "https://www.amazon.jobs/en/jobs/10621271"
+    },
+    "company": {
+      "name": "Amazon",
+      "tier": "slow",
+      "platform": "amazon"
+    },
+    "job": {
+      "title": "Amazon Internship Program 2027 | Operations SUMARÉ (SP)",
+      "company": "Amazon",
+      "ats_type": "amazon",
+      "ats_id": "10621271",
+      "url": "https://www.amazon.jobs/en/jobs/10621271",
+      "location": "Rio de Janeiro, Rio de Janeiro, BRA",
+      "requisition_id": "10621271"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "DWgN5vlLfxE2V5yK",
+      "tag": "SaVLYwMhfyaFpYDmguGegw==",
+      "ciphertext": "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"
+    }
+  }
+}
