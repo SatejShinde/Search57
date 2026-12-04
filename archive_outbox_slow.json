@@ -1,1 +1,37 @@
-{}
+{
+  "df7ce8e5458441f05b432175635247d49903c3cd3e4df2952a3562f559729eaf": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - AI System Architecture Modeling and Performance",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200070031",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557115280"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - AI System Architecture Modeling and Performance",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200070031",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557115280",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-04T23:01:41.303910Z",
+    "first_pending_at": 1796425301.303927,
+    "last_progress_at": 1796425301.303927,
+    "attempts_without_progress": 0
+  }
+}
