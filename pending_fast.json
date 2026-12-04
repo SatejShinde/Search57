@@ -1,1 +1,60 @@
-{}
+{
+  "s57_b0eafd23d7f8b4c4bdaab2f3c6876158": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2030933",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399096544"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2030933",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399096544",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_f71c1ea07d3fd1ac40aa4387d479a1b5": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Media and Entertainment Product Marketing Intern – Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2029604",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399096551"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Media and Entertainment Product Marketing Intern – Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2029604",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399096551",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
