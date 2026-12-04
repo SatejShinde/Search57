@@ -1,1 +1,41 @@
-{}
+{
+  "1fa9a8e1b9842bd25ea253744e775807fecc77c6c62f0cdf14a14a3fa18de123": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Data Science Engineer (PhD Coop)",
+      "location": "Atlanta, GA, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159328",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159328",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Data Science Engineer (PhD Coop)",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159328",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159328",
+        "location": "Atlanta, GA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-04T18:32:51.064538Z",
+    "first_pending_at": 1796409171.0645514,
+    "last_progress_at": 1796409171.2731702,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "pv1F/45CoKkYjyNc",
+      "tag": "psCM2mZABre1daMYx8K9nA==",
+      "ciphertext": "2clAngzau93+cGEjUOQu3sV5NQLesX0N6H43CfzYJNsiMmfZvjHMHK+ot5skk6EyT5a4uJLqtvtD9CoxuL5n0/Mz8n6GVIyEVqBWwocGEk6LbmbyuVvtEQeS1rrk2QjPHIJ7WMaosrUZqKSk1mrqieAubjrCXJ4qNFcxMhaDq185+p+83mY0L2IfVksaiLHRsy+Ii+4Kobb7WVA2Ap2ge9SVdJiMpyI9odHeForMV7nchKvyW6dkD3IAKt0MtfUhY5JUVoFVxb0bXEYqrBokgg2it3DuhKe3soEGC6n1dJSoRsX5HN8WOY/F1BKdF/k8LNvv1Wud5kn7SDj9sReTEI94QVX3J42ITWYHYJhlBBvkiwPOWN4NvdAAssbsNdnnXdQvPTB8tKwlGTxO3471Zfp8ySGncznuXxcptlucXmhVVk72/OOvasSOi7vXxuMaU//tZu1b8sZ6us/sQabCRuJaFNq9KSbojA=="
+    }
+  }
+}
