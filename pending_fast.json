@@ -1,1 +1,31 @@
-{}
+{
+  "s57_9a51433d3547cb3297b5a3ef69a7678c": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Agentic AI Engineer Intern - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2028524",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398311997"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Agentic AI Engineer Intern - Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2028524",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398311997",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
