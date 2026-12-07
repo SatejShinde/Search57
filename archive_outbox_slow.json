@@ -1,1 +1,37 @@
-{}
+{
+  "2c97923933bb77a178e093bc457b4419b773407412a02b7698b567e9472a9cad": {
+    "record": {
+      "company": "Microsoft",
+      "title": "UX Research INTERN",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200069676",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557114188"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "UX Research INTERN",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200069676",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557114188",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-07T20:01:42.682570Z",
+    "first_pending_at": 1796673702.6825843,
+    "last_progress_at": 1796673702.6825843,
+    "attempts_without_progress": 0
+  }
+}
