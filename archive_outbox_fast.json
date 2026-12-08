@@ -1,1 +1,35 @@
-{}
+{
+  "2da6c4443e673bc5e0ecb10cc64c2c2155fac5ff84a2d7162af779a0199e6a58": {
+    "record": {
+      "company": "Texas Instruments",
+      "title": "Product/Test Eng Intern",
+      "location": "Santa Clara, CA, United States",
+      "platform": "oracle",
+      "ats_id": "edbz.fa.us2.oraclecloud.com:25013575",
+      "requisition_id": "",
+      "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25013575",
+      "direct_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25013575"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Texas Instruments",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
+      },
+      "job": {
+        "title": "Product/Test Eng Intern",
+        "company": "Texas Instruments",
+        "ats_type": "oracle",
+        "ats_id": "edbz.fa.us2.oraclecloud.com:25013575",
+        "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25013575",
+        "location": "Santa Clara, CA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-08T16:52:13.203485Z",
+    "first_pending_at": 1796748733.2035046,
+    "last_progress_at": 1796748733.2035046,
+    "attempts_without_progress": 0
+  }
+}
