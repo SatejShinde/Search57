@@ -1,1 +1,34 @@
-{}
+{
+  "40075ab86838792887af2a607a673eb00390d8308f99ef79acdb93f811b93f82": {
+    "record": {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+      "location": "Cork, CO, IE",
+      "platform": "eightfold",
+      "ats_id": "3100536",
+      "requisition_id": "",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446722561204"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Qualcomm",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "qualcomm"
+      },
+      "job": {
+        "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+        "company": "Qualcomm",
+        "ats_type": "eightfold",
+        "ats_id": "3100536",
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722561204",
+        "location": "Cork, CO, IE",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-08T11:31:35.069759Z",
+    "first_pending_at": 1796729495.0697763,
+    "last_progress_at": 1796729495.0697763,
+    "attempts_without_progress": 0
+  }
+}
