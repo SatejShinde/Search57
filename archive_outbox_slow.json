@@ -1,1 +1,37 @@
-{}
+{
+  "d29cda8cfb8a10851bb86564a3d7693f9b0618ce66da1dfb5d974cd7ed434a7a": {
+    "record": {
+      "company": "Microsoft",
+      "title": "AV Producer INTERN",
+      "location": "IN",
+      "platform": "eightfold",
+      "ats_id": "200069959",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557114754"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "AV Producer INTERN",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200069959",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557114754",
+        "location": "IN",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-08T04:31:19.437317Z",
+    "first_pending_at": 1796704279.437334,
+    "last_progress_at": 1796704279.437334,
+    "attempts_without_progress": 0
+  }
+}
