@@ -1,1 +1,41 @@
-{}
+{
+  "0d9961a091039c8065abe13a1d6131c0e208cf23bee30e0e7d0141074a0326da": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Intern (Master's) - Marketing",
+      "location": "Charlotte, NC, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:160760",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#160760",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160760"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Intern (Master's) - Marketing",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:160760",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#160760",
+        "location": "Charlotte, NC, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-08T19:32:50.334794Z",
+    "first_pending_at": 1796758370.3348083,
+    "last_progress_at": 1796758370.4975026,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "FdAf8/7sTxiE7qA0",
+      "tag": "ifudY5sTR9ksQhEUimBRlg==",
+      "ciphertext": "fcjATSDbVI67zcK4ryR3grKsHQC+onTlW9AFS998QYjsRmzRo+GtDWyc+KQMbcEq/nntmg5SLm6nniXRGoj61wbm80QgHso8qDLMkECmEl6ritosUa33Lfl4gH50GQMQOn+2T2PerM5vYHI4FiZrNGgfkfvAhNoKl0qwJx1ub+iCV6lxYVZ8kjAX76BXBWi/8meTMz1WcunnCoKCJBKyYXhI6z2qo2nvGQDE4DRO+khaEoj3s1VLDAqPI/diX//edJTCYkh1chRHzC9JXuyomKkO/J9ZsRThzOXjh7k3fGskHelbuWtRRyx2lckG61yNBxkSOE4SVUIyIYRXm94o/Dx24+677vXNeECB+S5msSFy0ci6feclfoWcRKSik+IUaTK0LM+FQGv/vZI3nYr6OCFkGTGmlZGkVGhLDx+Q2tawQjh5Ss37lW0scUd98bBVPybm0YVAK6Qdxt/fiea/sZSlo207+o7xbsLI3tlrJKddmGUfi9iUrJ5oK3Sv6ZmHZfZkzQYvNII7gf1iVbMe4+I8nlATbAN9VCsqgVhFDxjF/TUz7behCEMB5NMgnDAfawrw/6hwgGtz3GO6b+MHZLyfZrYEV5IvUQdqrQ/+jN49MoGeq8A="
+    }
+  }
+}
