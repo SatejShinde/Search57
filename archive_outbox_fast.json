@@ -1,1 +1,34 @@
-{}
+{
+  "279496449f42e9b33f61121e3d5f1b4827db2ba9afd20322f21222dc16b8f135": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Product Marketing Manager for Local AI MBA Intern, Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2029396",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399160314"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Product Marketing Manager for Local AI MBA Intern, Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2029396",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399160314",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-08T11:51:09.355909Z",
+    "first_pending_at": 1796730669.3559217,
+    "last_progress_at": 1796730669.3559217,
+    "attempts_without_progress": 0
+  }
+}
