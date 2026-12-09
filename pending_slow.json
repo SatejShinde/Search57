@@ -1,1 +1,34 @@
-{}
+{
+  "s57_2f9f4d78e08a2ab5dc6fd84657f62dbe": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200070611",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557132052"
+    },
+    "company": {
+      "name": "Microsoft",
+      "tier": "slow",
+      "platform": "eightfold",
+      "slug": "microsoft",
+      "base_url": "https://apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "job_url_host": "https://jobs.careers.microsoft.com"
+    },
+    "job": {
+      "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+      "company": "Microsoft",
+      "ats_type": "eightfold",
+      "ats_id": "200070611",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557132052",
+      "location": "Redmond, WA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
