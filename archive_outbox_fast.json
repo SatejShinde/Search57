@@ -1,1 +1,41 @@
-{}
+{
+  "a1c2c7e102a69838e729d1c269d3eb6f5273a28352bcc5d8cd7f1894096fc791": {
+    "record": {
+      "company": "Emerson Electric",
+      "title": "Cloud Software Engineering Intern",
+      "location": "Austin, TX, United States",
+      "platform": "oracle",
+      "ats_id": "hdjq.fa.us2.oraclecloud.com:26008995",
+      "requisition_id": "",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1#26008995",
+      "direct_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Emerson Electric",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
+      },
+      "job": {
+        "title": "Cloud Software Engineering Intern",
+        "company": "Emerson Electric",
+        "ats_type": "oracle",
+        "ats_id": "hdjq.fa.us2.oraclecloud.com:26008995",
+        "url": "https://hdjq.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1#26008995",
+        "location": "Austin, TX, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-09T06:22:54.827297Z",
+    "first_pending_at": 1796797374.8273108,
+    "last_progress_at": 1796797375.3839796,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "Lr0lRvIfFVC999yT",
+      "tag": "bwQQqdxUyx/EbKhFBRyTVg==",
+      "ciphertext": "EuD0oY9LgqdoJloubTuAhVx21h/TAFi8EHh8jmt1q0YIOrnZ9PxseFuDyoy+gBt0l4qGFFTmtRRySuKkw3Y5R66Al9GObVD8Bal+YvIq+/8NH4Zl248vOt9cockD99n0EVi0o/y0ZG4HId3xbJym/oeKhL9MlLEFzJtmyndmswU8sL9d0EdV4XcnBZAxuzA8CPcl//EgrCORhyzZTawhKa7FusP+vY0icZQT3CJ4CmHgHt3+6HIUkydhPnBefjTHGiXWXfdcnRnfqfZbuvN/W+VU68wsVmJtyfxcCDBAAw8vQeVUATGxw48AtPoBhMEtQ7KBBc2nKMmAYLs6pwR4HLcY+8xNRWfk7Q4Gq4losm1oAWrT3hK5ogKrgLZi6/haHsu2uWgr7HrI6NtHHqAQ7dqWzXQqLeSro1+1VpiY1Hdv195zvQrBoRjZjD2AHVWD4+dw6F2VTb7k6WlQOqOf4J2wp9r4DiRpIG6ZSUbFNqgYFhFEXuDXoXSmiE3/9BBPmPm11GKp65IzcXbVPtMtBpHLzuYU0uUJVG8zJ3GcT1taUPnNRsWdeP4bAXsDcrYTAbXYon0qFhKK/ni4dRp0kvCbiuHYIlROcTCm/4jXbqUanfJypLO9gUYepesLT/7D+E62Kyc9vfn4KOyoaKHMNPTU4vdozMTf3eWtKXwg2/i1a0X30feh5LUEkKtjFW+NasYMDJw5fJnOD3fTCsntLjFTg4+tyfteMdZq/NIF/CHS7/oVabuPpdqIQni7pB4gaPg0yXZJ+7WkHLmrCTgY0oSbCmNKkhEjOLE0IN8rzYAD9/uWCWkwJIsyV0BqD+8k81QjjagCSU3EZpmgWohvZnv8IG+33QgnUw3e8n3K810XVrXwRfu23A00r8Qnn6IUBq6gY1fPcEcbwJ30gvGmpMrgNKTGvby7xZyUjA+nTXxaFxGAiEZaf07VCNtqreUwQmLU10VZwzUdTH7Gut9+1/NcMuwJh9htycjXU6sFAbbRgxRVqUymWr3TxFkpfaqHHqlC+RMwoSOA/g0NnNlLMgSd+pfVxtrbyUaYGTCr9WT3xrhsFQj3HWwrjfPNcTtIx+qLadlJzUNJ6c5yL39hfocZmoNSGvUkgN9JO5hl6e+adCOl1fXuDUFl+8LcWdPBpVQQVM4zhZzH976LKI+JdMawSOqUhrw66yZpfh8lMpRsU6SQ"
+    }
+  }
+}
