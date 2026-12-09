@@ -1,1 +1,40 @@
-{}
+{
+  "13eb63d8f3b5f86797d349a13a0ad7cd70dfe092ee0541773fe55cf12a867125": {
+    "record": {
+      "company": "Microchip",
+      "title": "Intern – Technician (Yield and Product Engineering)",
+      "location": "MA - Lawrence",
+      "platform": "workday",
+      "ats_id": "R5093-26",
+      "requisition_id": "R5093-26",
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microchip",
+        "tier": "fast",
+        "platform": "workday",
+        "url": "https://microchiphr.wd5.myworkdayjobs.com/external"
+      },
+      "job": {
+        "title": "Intern – Technician (Yield and Product Engineering)",
+        "company": "Microchip",
+        "ats_type": "workday",
+        "ats_id": "R5093-26",
+        "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26",
+        "location": "MA - Lawrence",
+        "requisition_id": "R5093-26"
+      }
+    },
+    "observed_at": "2026-12-09T16:14:19.484972Z",
+    "first_pending_at": 1796832859.4849963,
+    "last_progress_at": 1796832859.5148456,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "5niDR6PJQMKcaKKx",
+      "tag": "jA5NIWWiESTQu1ucTpluAA==",
+      "ciphertext": "Zo5H2tNwu5f/qomvvXPIaILtzIgNAAgkX53kvSGl+8IzbGhXgQcgVt5DvOA4NDbUPFxyN8azcHLornN1sUoIr7kJiBfw+vBAmZ0lr1xelPh6gN0VCnTlsRzK"
+    }
+  }
+}
