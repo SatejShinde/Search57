@@ -1,1 +1,35 @@
-{}
+{
+  "80f3f9892f9d0f579b5f52a1978c3dddb0a2dc97813abbd784060e150d8b2907": {
+    "record": {
+      "company": "Texas Instruments",
+      "title": "Digital Failure Analysis Intern - MS/PhD - Lehi, UT",
+      "location": "Lehi, UT, United States",
+      "platform": "oracle",
+      "ats_id": "edbz.fa.us2.oraclecloud.com:25016014",
+      "requisition_id": "",
+      "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25016014",
+      "direct_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016014"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Texas Instruments",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
+      },
+      "job": {
+        "title": "Digital Failure Analysis Intern - MS/PhD - Lehi, UT",
+        "company": "Texas Instruments",
+        "ats_type": "oracle",
+        "ats_id": "edbz.fa.us2.oraclecloud.com:25016014",
+        "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25016014",
+        "location": "Lehi, UT, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-10T16:52:13.480323Z",
+    "first_pending_at": 1796921533.4803386,
+    "last_progress_at": 1796921533.4803386,
+    "attempts_without_progress": 0
+  }
+}
