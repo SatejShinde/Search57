@@ -1,1 +1,74 @@
-{}
+{
+  "05c13b754944fdaabe50a707d3f52573ca8caa7f3a93ffacff63ffe2ced77398": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+      "location": "Mountain View, CA, US",
+      "platform": "eightfold",
+      "ats_id": "200070769",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557132582"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200070769",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557132582",
+        "location": "Mountain View, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-10T21:31:31.060641Z",
+    "first_pending_at": 1796938291.0606532,
+    "last_progress_at": 1796938291.0606532,
+    "attempts_without_progress": 0
+  },
+  "ba62bae93601a28710b9890ad433b4d1ada86cbf697887522a07b6c502827159": {
+    "record": {
+      "company": "Amazon",
+      "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting",
+      "location": "Seattle, Washington, USA",
+      "platform": "amazon",
+      "ats_id": "10597127",
+      "requisition_id": "10597127",
+      "url": "https://www.amazon.jobs/en/jobs/10597127"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Amazon",
+        "tier": "slow",
+        "platform": "amazon"
+      },
+      "job": {
+        "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting",
+        "company": "Amazon",
+        "ats_type": "amazon",
+        "ats_id": "10597127",
+        "url": "https://www.amazon.jobs/en/jobs/10597127",
+        "location": "Seattle, Washington, USA",
+        "requisition_id": "10597127"
+      }
+    },
+    "observed_at": "2026-12-10T21:31:42.465898Z",
+    "first_pending_at": 1796938302.4659123,
+    "last_progress_at": 1796938302.631662,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "vsru50hccrHIuK+t",
+      "tag": "F99UArJVQz3LN9y9RnZR8A==",
+      "ciphertext": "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"
+    }
+  }
+}
