@@ -1,1 +1,31 @@
-{}
+{
+  "s57_ad343fe27d459775e62269523c570654": {
+    "record": {
+      "company": "Microchip",
+      "title": "Intern-Engineering (Power Electronics)",
+      "location": "AZ - Chandler",
+      "platform": "workday",
+      "ats_id": "R4971-26",
+      "requisition_id": "R4971-26",
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--Power-Electronics-_R4971-26"
+    },
+    "company": {
+      "name": "Microchip",
+      "tier": "fast",
+      "platform": "workday",
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/external"
+    },
+    "job": {
+      "title": "Intern-Engineering (Power Electronics)",
+      "company": "Microchip",
+      "ats_type": "workday",
+      "ats_id": "R4971-26",
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--Power-Electronics-_R4971-26",
+      "location": "AZ - Chandler",
+      "requisition_id": "R4971-26"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
