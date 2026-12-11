@@ -1,1 +1,31 @@
-{}
+{
+  "s57_4e21ca13c05bac11fa61aa039caa3351": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2030956",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399225293"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2030956",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399225293",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
