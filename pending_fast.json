@@ -1,1 +1,524 @@
-{}
+{
+  "s57_8a0a833dbfdb206be45852f7fe24ecaf": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - Centralized console view in MX2 for collecting, navigating, and assisting in issue resolution",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14521",
+      "requisition_id": "300002722993465",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738123"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - Centralized console view in MX2 for collecting, navigating, and assisting in issue resolution",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14521",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738123",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002722993465"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_2d882c5753678c5a164febc563d74829": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027-Local LLM Assistant for Embedded Software",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14551",
+      "requisition_id": "300002728072541",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738116"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027-Local LLM Assistant for Embedded Software",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14551",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738116",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002728072541"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_073d92473909c4a926c8309dbfb1f2cf": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027- AI-Based Feature Modeling for Flash/NVM IPs",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14550",
+      "requisition_id": "300002728072473",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738093"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027- AI-Based Feature Modeling for Flash/NVM IPs",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14550",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738093",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002728072473"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_a40bb8c7a3ce7d574df6b846629a18a6": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027- Performance enhancement of STM32CubeProgrammer",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14525",
+      "requisition_id": "300002720321197",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738100"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027- Performance enhancement of STM32CubeProgrammer",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14525",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738100",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002720321197"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_54431a6d43b2bb3b8b4e42a60e4752d2": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027- Automatic Framework to validate Tools AI connectors & associated skills",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14527",
+      "requisition_id": "300002715721998",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738124"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027- Automatic Framework to validate Tools AI connectors & associated skills",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14527",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738124",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002715721998"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_6f13883a61746266730bb4e711262bb0": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - Onboard AI-Driven Runtime Clock Anomaly Detection",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14552",
+      "requisition_id": "300002728072608",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738112"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - Onboard AI-Driven Runtime Clock Anomaly Detection",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14552",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738112",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002728072608"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_40fb4252c7f0854d9defeef8153480ee": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - AI-Driven Debug Agent for Cross-Domain Root Cause Analysis in STM32 FPGA Validation",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14563",
+      "requisition_id": "300002723171788",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738126"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - AI-Driven Debug Agent for Cross-Domain Root Cause Analysis in STM32 FPGA Validation",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14563",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738126",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002723171788"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_a8b1169c41b9dd04da200aee81c71b32": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - STM32 Open Bootloader Improvements",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14578",
+      "requisition_id": "300002723171887",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738128"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - STM32 Open Bootloader Improvements",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14578",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738128",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002723171887"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_7378961d11b66142255b53b72c35788c": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - Develop CMSIS_Driver_STM32 shim layer for HAL2",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14598",
+      "requisition_id": "300002729683494",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738110"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - Develop CMSIS_Driver_STM32 shim layer for HAL2",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14598",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738110",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002729683494"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_0d5c707dbad1f4ffb76d16bd55dfb556": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027- Automatic Validation of the STM32Cube Programmer GUI Multi-Languages using AI technologies",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14515",
+      "requisition_id": "300002720321121",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738125"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027- Automatic Validation of the STM32Cube Programmer GUI Multi-Languages using AI technologies",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14515",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738125",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002720321121"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_28f5633845980585809344062406e97a": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - Develop BSP drivers and Demo for the B-CAMS-IMX extension module for STM32N6570-DK board",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14597",
+      "requisition_id": "300002729683404",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738120"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - Develop BSP drivers and Demo for the B-CAMS-IMX extension module for STM32N6570-DK board",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14597",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738120",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002729683404"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_c4d0c49022d52bdcebe8aed54d50d4c8": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027- STM32 Cube Configuration and code generation test automation using AI",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14613",
+      "requisition_id": "300002707643987",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738114"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027- STM32 Cube Configuration and code generation test automation using AI",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14613",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738114",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002707643987"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_c38a6b196d4ffbe99a291394ddd18ec5": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - Application Note on how to use XSPI configurations on the target STM32 device",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14634",
+      "requisition_id": "300002738642141",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173737165"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - Application Note on how to use XSPI configurations on the target STM32 device",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14634",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173737165",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002738642141"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_3bdf7344aa7c8defed74e6cd917aa6cb": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - Migrating CI/CD Pipelines from Jenkins to GitHub Actions",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14614",
+      "requisition_id": "300002739623054",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738074"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - Migrating CI/CD Pipelines from Jenkins to GitHub Actions",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14614",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738074",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002739623054"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_60326f183acf1471e6c28881ef8e0d95": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027 - AI-Powered STM32 Characterization and Test Automation",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14685",
+      "requisition_id": "300002741819542",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173722819"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027 - AI-Powered STM32 Characterization and Test Automation",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14685",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173722819",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002741819542"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_6a5fad856c98d29adadbc56e5dae02d8": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027- Benchmarking Framework for AI Solution Evaluation",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14688",
+      "requisition_id": "300002744137144",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173737267"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027- Benchmarking Framework for AI Solution Evaluation",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14688",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173737267",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002744137144"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_592115bd10a66d272aeebc4f97ec75f2": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "PFE Internship 2027- GenAI Knowledge Base Connectors for Customer Support",
+      "location": "Tunis, Tunis Governorate, TN",
+      "platform": "eightfold",
+      "ats_id": "14681",
+      "requisition_id": "300002739043968",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738108"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "PFE Internship 2027- GenAI Knowledge Base Connectors for Customer Support",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "14681",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738108",
+      "location": "Tunis, Tunis Governorate, TN",
+      "requisition_id": "300002739043968"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_259b916d31fbb1d3085ae281b5b660da": {
+    "record": {
+      "company": "STMicroelectronics",
+      "title": "Warehouse Intern",
+      "location": "Kirkop, MT",
+      "platform": "eightfold",
+      "ats_id": "8952",
+      "requisition_id": "300001461905572",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637169372622"
+    },
+    "company": {
+      "name": "STMicroelectronics",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "stmicroelectronics"
+    },
+    "job": {
+      "title": "Warehouse Intern",
+      "company": "STMicroelectronics",
+      "ats_type": "eightfold",
+      "ats_id": "8952",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637169372622",
+      "location": "Kirkop, MT",
+      "requisition_id": "300001461905572"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
