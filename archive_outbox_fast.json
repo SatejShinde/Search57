@@ -1,1 +1,66 @@
-{}
+{
+  "c330509bdfd417881e68bb2075cbc535966381beb3f98c55eb88b5e718acc1d3": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "AI Operations Technical Program Management Intern - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031058",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399221260"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "AI Operations Technical Program Management Intern - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031058",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399221260",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-11T18:21:08.489535Z",
+    "first_pending_at": 1797013268.4895506,
+    "last_progress_at": 1797013268.4895506,
+    "attempts_without_progress": 0
+  },
+  "3f3d7a0b43a854c9f106a72a494613d85068d7eadd543bb39e731ff431bc19df": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031055",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399221271"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031055",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399221271",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-11T18:21:10.303651Z",
+    "first_pending_at": 1797013270.3036714,
+    "last_progress_at": 1797013270.3036714,
+    "attempts_without_progress": 0
+  }
+}

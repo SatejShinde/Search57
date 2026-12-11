@@ -1,1 +1,60 @@
-{}
+{
+  "s57_d36e7356b6c6bd62e0638a2d7ea338ff": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "AI Operations Technical Program Management Intern - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031058",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399221260"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "AI Operations Technical Program Management Intern - Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2031058",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399221260",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_ed218924cfffc78dfb85bf6d29c09411": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031055",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399221271"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2031055",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399221271",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
