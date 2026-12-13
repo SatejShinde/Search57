@@ -1,1 +1,89 @@
-{}
+{
+  "s57_1be63d406e9276ac3ee3d74d50f21386": {
+    "record": {
+      "company": "Western Digital",
+      "title": "Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree)",
+      "location": "BangPa-in, PHRA NAKHON SI AYUTTHAYA, th",
+      "platform": "smartrecruiters",
+      "ats_id": "744000166813459",
+      "requisition_id": "REF33833B",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166813459"
+    },
+    "company": {
+      "name": "Western Digital",
+      "tier": "fast",
+      "platform": "smartrecruiters",
+      "slug": "westerndigital"
+    },
+    "job": {
+      "title": "Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree)",
+      "company": "Western Digital",
+      "ats_type": "smartrecruiters",
+      "ats_id": "744000166813459",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166813459",
+      "location": "BangPa-in, PHRA NAKHON SI AYUTTHAYA, th",
+      "requisition_id": "REF33833B"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_78c086120c97b65d2bcd5aa992cbe93a": {
+    "record": {
+      "company": "Western Digital",
+      "title": "Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree)",
+      "location": "BangPa-in, PHRA NAKHON SI AYUTTHAYA, th",
+      "platform": "smartrecruiters",
+      "ats_id": "744000166813409",
+      "requisition_id": "REF33834Q",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166813409"
+    },
+    "company": {
+      "name": "Western Digital",
+      "tier": "fast",
+      "platform": "smartrecruiters",
+      "slug": "westerndigital"
+    },
+    "job": {
+      "title": "Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree)",
+      "company": "Western Digital",
+      "ats_type": "smartrecruiters",
+      "ats_id": "744000166813409",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166813409",
+      "location": "BangPa-in, PHRA NAKHON SI AYUTTHAYA, th",
+      "requisition_id": "REF33834Q"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_43364bd43deb1e628652c865afb2ba2a": {
+    "record": {
+      "company": "Western Digital",
+      "title": "Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree)",
+      "location": "BangPa-in, PHRA NAKHON SI AYUTTHAYA, th",
+      "platform": "smartrecruiters",
+      "ats_id": "744000166813359",
+      "requisition_id": "REF33832N",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166813359"
+    },
+    "company": {
+      "name": "Western Digital",
+      "tier": "fast",
+      "platform": "smartrecruiters",
+      "slug": "westerndigital"
+    },
+    "job": {
+      "title": "Intern – Manufacturing Engineer (Studying Bachelor or Master's Degree)",
+      "company": "Western Digital",
+      "ats_type": "smartrecruiters",
+      "ats_id": "744000166813359",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166813359",
+      "location": "BangPa-in, PHRA NAKHON SI AYUTTHAYA, th",
+      "requisition_id": "REF33832N"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
