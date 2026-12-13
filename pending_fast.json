@@ -1,1 +1,31 @@
-{}
+{
+  "s57_b4277451f7a641c0319f40c582b93cd7": {
+    "record": {
+      "company": "Western Digital",
+      "title": "Research Intern, Hardware Development Engineering (Studying Master's Degree)",
+      "location": "Phra Nakhon Si Ayutthaya,, BangPa-in, th",
+      "platform": "smartrecruiters",
+      "ats_id": "744000166809988",
+      "requisition_id": "REF34920J",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166809988"
+    },
+    "company": {
+      "name": "Western Digital",
+      "tier": "fast",
+      "platform": "smartrecruiters",
+      "slug": "westerndigital"
+    },
+    "job": {
+      "title": "Research Intern, Hardware Development Engineering (Studying Master's Degree)",
+      "company": "Western Digital",
+      "ats_type": "smartrecruiters",
+      "ats_id": "744000166809988",
+      "url": "https://jobs.smartrecruiters.com/westerndigital/744000166809988",
+      "location": "Phra Nakhon Si Ayutthaya,, BangPa-in, th",
+      "requisition_id": "REF34920J"
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
