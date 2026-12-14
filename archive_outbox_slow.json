@@ -1,1 +1,37 @@
-{}
+{
+  "268c87d723a60b9fd131b7a710f0944957e99a3a026c6a214329f9c648e744ce": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - Data Accelerator Pathfinding",
+      "location": "Hillsboro, OR, US",
+      "platform": "eightfold",
+      "ats_id": "200071087",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557138196"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - Data Accelerator Pathfinding",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200071087",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557138196",
+        "location": "Hillsboro, OR, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-14T22:01:52.516030Z",
+    "first_pending_at": 1797285712.5160496,
+    "last_progress_at": 1797285712.5160496,
+    "attempts_without_progress": 0
+  }
+}
