@@ -1,1 +1,38 @@
-{}
+{
+  "s57_335d8a3d23f195b21da141cddb1d4f74": {
+    "record": {
+      "company": "Emerson Electric",
+      "title": "Human Resources Intern",
+      "location": "Round Rock, TX, United States",
+      "platform": "oracle",
+      "ats_id": "hdjq.fa.us2.oraclecloud.com:26013589",
+      "requisition_id": "",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1#26013589",
+      "direct_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013589"
+    },
+    "company": {
+      "name": "Emerson Electric",
+      "tier": "fast",
+      "platform": "oracle",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
+    },
+    "job": {
+      "title": "Human Resources Intern",
+      "company": "Emerson Electric",
+      "ats_type": "oracle",
+      "ats_id": "hdjq.fa.us2.oraclecloud.com:26013589",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX_1#26013589",
+      "location": "Round Rock, TX, United States",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "eK46ul+aBYMhl2V/",
+      "tag": "DdIeY3oNfDYpTK7HFo3xSQ==",
+      "ciphertext": "XiNw1stfMdTIKrcP2U/IO5zrP90mJEVLQtgtRsf8K7/0rz5Y8c2NBp/oMCIR4b4xAlWmGbHtHja9e53mNPUOBl8d23cvWodqhsOeOT7mUHxqJy3Ppe36oJ1xf4E55+mKsQar5w8PefLNvQZM96I7yGTeXP46CbNS8XCsuiE9EF1w9manxHee6rgu/0w6JZvs7tpZEBRzKXWTzyBFEukYep04TbL0OwEscUdBgJmMZtVLJezzoEiznImBAh64hxpdIA0l5IWl01GsOflFgUL2O045/tykSOzJNYKKgJeeM1SpldWBDcDZZvUS6RMQ4GRQHF5e2hyFOUObYpl5786NVh3M2ntlAasKdvaWPMTvCAWTBW03zcLumuCtjQTggrES9POpUBHrK+i2hvgIvdacWVscGXYg4G37PZkuw20EfRlS7aYiNoYdb2qe9kNBLbQnEM9/fRH6k3A/6zeL/MfRfHQnRXJNa+zOWDXRQr+s2Yt7/XVPpFOKVxliNUpdbrC006a3kBG7yk26vchUeMaOU45mIfDle17NL0kwRxRwlujxHeP7P56lslJesLujZyIPGue9HBgH3pXrBivSOUzIAZWEyR2iKRQWaFBSsK1p78c5pv0="
+    }
+  }
+}
