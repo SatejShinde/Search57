@@ -1,1 +1,35 @@
-{}
+{
+  "84a6297c7316ff89f785535db8690cd6965ef6f97107cc615bbea6312a62327c": {
+    "record": {
+      "company": "Honeywell",
+      "title": "HSE Intern (Bachelor's) OH or NE",
+      "location": "Geneva, OH, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:160510",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#160510",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160510"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "HSE Intern (Bachelor's) OH or NE",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:160510",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#160510",
+        "location": "Geneva, OH, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-15T15:42:28.652136Z",
+    "first_pending_at": 1797349348.652149,
+    "last_progress_at": 1797349348.652149,
+    "attempts_without_progress": 0
+  }
+}
