@@ -1,1 +1,66 @@
-{}
+{
+  "3b71192434a1c6521242614aa219de62c9b498bbdd2946986885da74b502188f": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Developer Relations Intern, Physical AI - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031603",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399263418"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Developer Relations Intern, Physical AI - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031603",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399263418",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-15T21:51:09.625832Z",
+    "first_pending_at": 1797371469.6258473,
+    "last_progress_at": 1797371469.6258473,
+    "attempts_without_progress": 0
+  },
+  "8bab57a2978144a7a3eda8790ad61525d9b217bc37ccfcb093eb8476f096aa3c": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Treasury Analyst MBA Intern – Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031490",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399263481"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Treasury Analyst MBA Intern – Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031490",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399263481",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-15T21:51:10.273374Z",
+    "first_pending_at": 1797371470.2733939,
+    "last_progress_at": 1797371470.2733939,
+    "attempts_without_progress": 0
+  }
+}

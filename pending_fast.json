@@ -1,1 +1,60 @@
-{}
+{
+  "s57_17cf2ee2fbe8eb73c1a14a5620c36927": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Developer Relations Intern, Physical AI - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031603",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399263418"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Developer Relations Intern, Physical AI - Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2031603",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399263418",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  },
+  "s57_152b6546698b319f820575da48d89810": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Treasury Analyst MBA Intern – Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031490",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399263481"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Treasury Analyst MBA Intern – Summer 2027",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2031490",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399263481",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
