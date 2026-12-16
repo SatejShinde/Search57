@@ -1,1 +1,31 @@
-{}
+{
+  "s57_6ac22c4113ec221f2faf718fd37a6e98": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031622",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399314043"
+    },
+    "company": {
+      "name": "NVIDIA",
+      "tier": "fast",
+      "platform": "eightfold",
+      "slug": "nvidia"
+    },
+    "job": {
+      "title": "Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection",
+      "company": "NVIDIA",
+      "ats_type": "eightfold",
+      "ats_id": "JR2031622",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399314043",
+      "location": "Santa Clara, CA, US",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0
+  }
+}
