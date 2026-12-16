@@ -1,1 +1,37 @@
-{}
+{
+  "afae365a767a23b5355cc2aa10581bf38a6abede25e32fb61bc3428886d1c765": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - Efficient AI",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200071502",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557139312"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - Efficient AI",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200071502",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557139312",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-16T17:31:40.364039Z",
+    "first_pending_at": 1797442300.3640523,
+    "last_progress_at": 1797442300.3640523,
+    "attempts_without_progress": 0
+  }
+}
