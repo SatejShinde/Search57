@@ -1,1 +1,41 @@
-{}
+{
+  "f32c5e0fb01e8ffbd09bcb6d75a9b13a99c5f80a2623915632567ce170723d32": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Intern - Strategic Sourcing Specialist (Bachelors)",
+      "location": "Charlotte, NC, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:161887",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#161887",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161887"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Intern - Strategic Sourcing Specialist (Bachelors)",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:161887",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#161887",
+        "location": "Charlotte, NC, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-16T23:34:20.214261Z",
+    "first_pending_at": 1797464060.2142813,
+    "last_progress_at": 1797464060.2440865,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "rnx7SXYo/U0M62Qg",
+      "tag": "Iu2d+UYRjElupTkP4AhNjw==",
+      "ciphertext": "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"
+    }
+  }
+}
