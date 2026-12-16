@@ -1,1 +1,38 @@
-{}
+{
+  "s57_f6eac355b52ddcd758d807f6dd173902": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Intern - Strategic Sourcing Specialist (Bachelors)",
+      "location": "Charlotte, NC, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:161887",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#161887",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161887"
+    },
+    "company": {
+      "name": "Honeywell",
+      "tier": "fast",
+      "platform": "oracle",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+    },
+    "job": {
+      "title": "Intern - Strategic Sourcing Specialist (Bachelors)",
+      "company": "Honeywell",
+      "ats_type": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:161887",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#161887",
+      "location": "Charlotte, NC, United States",
+      "requisition_id": null
+    },
+    "alert_sent": true,
+    "acks": {},
+    "attempts": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "XFwBZW7rlYYXL3m2",
+      "tag": "aGwzb+1boC2W+TtOpXasJw==",
+      "ciphertext": "PTfHp/a777RjDYrYdBIBC8H30RXsl2+1xggARQKlLuSEPaDDTxj85WV2J3V5d+99u+AWtYlmx3gV7mU/ORop5GrqV3+899IrIqpYeO9PKX9FaUm0oNboaAY22VBEK5CN43UAAQJmQTRhfwL4LXwsKNQMYAewfj7pq8wHYXv5670AGq26K8ocrF3ohiO/nWGCfolPIJH4RQ3VOtWLeMndyVRIz4BvN5A/ovKwoDjxcKKE3mc3lSZFJ9ebn4nD+/g+EOfVHoXKmYEycMvTm/e/o/KQ9uQWvxVF/ydHTtVMQxefyPy4fEu/n+tIaybBmnPez8NewG862OUUsgIB0kfNRByTzslQpKH8+0ywUxt+vnJaxxZ45eoE9QKOVcOo8ebMryUtPdoBM0eNhphT1Es3KlHCmP+QOCAO64mgPiXFwaIM1+mS4qRnRqcsFc43JALmNNA="
+    }
+  }
+}
