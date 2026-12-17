@@ -1,1 +1,41 @@
-{}
+{
+  "e8ad2bf2ebd6b4b8e8ad695ddf7de97529405c675ba35275c1b63bd65fea639e": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+      "location": "Charlotte, NC, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:156200",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#156200",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:156200",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#156200",
+        "location": "Charlotte, NC, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-17T20:12:24.900340Z",
+    "first_pending_at": 1797538344.900356,
+    "last_progress_at": 1797538345.0425308,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "SdmRX3hFeMvPhWsD",
+      "tag": "0s2PzRgJqCRQmwrFvlQ6zg==",
+      "ciphertext": "1zAutaHRoBI0iay6yAQyRgflznqEg28JE48FoF64fS0lpkXkp2xQtLYOOLTZodtishWuBuTvheXWRahUJfuEW/H9mtyQcaEKqr/zr8mPey+AVQFMTdNpxDLTAPhI89PR3a/CQZ0sj5xRnTJoRh/1ZOTMIEA9SJf+daEkjdcdwAJpnArT+DtPusQONS2AOH0dHgGY3fChzHJyU1sqZ4wuQ8tI13iz9BbSiGS8t1HqhfiPZABcOrNKmqTU3L8JVYishSZ75+sASIjdI7BoO4NjXovmNlURZ+MJkQMAlepx5/u8xrE3EPhcwXaDnEXePJsQXYMQRLkPGTKUROg61ZXZwTUeJsY2VhbW93THwXdKGGwHg7JntlhIrk0odREWwA0tA/qXboel4j9WSA8oLE/v2YFOoJ+IU0A="
+    }
+  }
+}
