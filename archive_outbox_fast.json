@@ -1,1 +1,98 @@
-{}
+{
+  "94848d81b8c287841f56a92ea3d0add4a339b1420a4a050b81883d79f5cdf240": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Advanced Cooling Research Intern, Data Center Engineering - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031616",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399358774"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Advanced Cooling Research Intern, Data Center Engineering - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031616",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399358774",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-17T01:41:10.813349Z",
+    "first_pending_at": 1797471670.8133655,
+    "last_progress_at": 1797471670.8133655,
+    "attempts_without_progress": 0
+  },
+  "ffa357f81ecd2663c8b349b67a7815e356386bac5e9c58ad4546b377a92a39c8": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "AI Factory Digital Twin Intern - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031587",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399358776"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "AI Factory Digital Twin Intern - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031587",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399358776",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-17T01:41:12.338444Z",
+    "first_pending_at": 1797471672.3384666,
+    "last_progress_at": 1797471672.3384666,
+    "attempts_without_progress": 0
+  },
+  "261365fed36213c5c91500144233e7ec927f995a09166c98a88eda3bfeb01881": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031670",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399358779"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031670",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399358779",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-17T01:41:13.080907Z",
+    "first_pending_at": 1797471673.0809267,
+    "last_progress_at": 1797471673.0809267,
+    "attempts_without_progress": 0
+  }
+}
