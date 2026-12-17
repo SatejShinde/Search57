@@ -1,1 +1,35 @@
-{}
+{
+  "bf5e163e4a8b4acc2446bcfca9844817311bb475d6e0bef8079a7ad10b5cb050": {
+    "record": {
+      "company": "Texas Instruments",
+      "title": "Magnetics Systems Engineering Intern",
+      "location": "Dallas, TX, United States",
+      "platform": "oracle",
+      "ats_id": "edbz.fa.us2.oraclecloud.com:25020908",
+      "requisition_id": "",
+      "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25020908",
+      "direct_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020908"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Texas Instruments",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX"
+      },
+      "job": {
+        "title": "Magnetics Systems Engineering Intern",
+        "company": "Texas Instruments",
+        "ats_type": "oracle",
+        "ats_id": "edbz.fa.us2.oraclecloud.com:25020908",
+        "url": "https://edbz.fa.us2.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=CX#25020908",
+        "location": "Dallas, TX, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-17T05:32:29.075299Z",
+    "first_pending_at": 1797485549.0753129,
+    "last_progress_at": 1797485549.0753129,
+    "attempts_without_progress": 0
+  }
+}
