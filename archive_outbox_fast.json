@@ -1,1 +1,41 @@
-{}
+{
+  "36a6832cedc6a16455d701cacdbff3451f56a39e1a28413507a7b567108fac80": {
+    "record": {
+      "company": "Honeywell",
+      "title": "Full Stack Software Engineer (Masters Co-op)",
+      "location": "Atlanta, GA, United States",
+      "platform": "oracle",
+      "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159306",
+      "requisition_id": "",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159306",
+      "direct_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Honeywell",
+        "tier": "fast",
+        "platform": "oracle",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell"
+      },
+      "job": {
+        "title": "Full Stack Software Engineer (Masters Co-op)",
+        "company": "Honeywell",
+        "ats_type": "oracle",
+        "ats_id": "ibqbjb.fa.ocs.oraclecloud.com:159306",
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/?keyword=&mode=jobs&lang=en&site_number=Honeywell#159306",
+        "location": "Atlanta, GA, United States",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-17T16:22:30.675393Z",
+    "first_pending_at": 1797524550.6754055,
+    "last_progress_at": 1797524552.6856124,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "UhV62ofA+E6100cc",
+      "tag": "tZpWmG/3moONsoDbPx5JFQ==",
+      "ciphertext": "fzuRaNLNyFERlaDR0DMnpHnf9KAP1y3qjXWogR+LxFgWxu+MM/KLf3sUZE2YVNp9OueKM/iUdM9umU1aKZs51TJ5mlAfvQrt+RGciOWASRfo4t+WCfTUQ3avtxK+vLRS4d8NMFw2l3wMmnTxTA6p0C83J0UFCj8N+aNFPsZJ0KfDHbo8/PuaBAoCn5gp11ldsqFoBq+HBDqlZL56hTRdQDpne7Qb1TiumDLZQ5TQ6lTGn8BNRz8CE/BMoZ7OHpmohQwgrCGaEaFPpFQbLaH4kCGszDCr1VAJfe7QbXmIipHAghwqVAGbbzUUMqcTMNNiG8Vq+mOJ4olwZ26n1bkWAnj7YZwczQwJZe9VNeEJCRQnMK73cugn5nc6uyqlDud08MC1qSmYeEc="
+    }
+  }
+}
