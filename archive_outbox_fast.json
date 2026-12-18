@@ -1,1 +1,34 @@
-{}
+{
+  "443e2b48d3dc85386ab0d27fda5c745025c77440017f27ed4d0b8906240ada32": {
+    "record": {
+      "company": "Qualcomm",
+      "title": "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
+      "location": "Amsterdam, NH, NL",
+      "platform": "eightfold",
+      "ats_id": "3101330",
+      "requisition_id": "",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446722813260"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Qualcomm",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "qualcomm"
+      },
+      "job": {
+        "title": "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
+        "company": "Qualcomm",
+        "ats_type": "eightfold",
+        "ats_id": "3101330",
+        "url": "https://qualcomm.eightfold.ai/careers/job/446722813260",
+        "location": "Amsterdam, NH, NL",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-18T17:02:06.019561Z",
+    "first_pending_at": 1797613326.0195782,
+    "last_progress_at": 1797613326.0195782,
+    "attempts_without_progress": 0
+  }
+}
