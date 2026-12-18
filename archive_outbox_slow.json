@@ -1,1 +1,37 @@
-{}
+{
+  "a9f538a03ed4b3f915e6004517b0de12bea907ca32e74f1bb9c655beeb181a1a": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - AI Systems Architecture & Codesign",
+      "location": "Mountain View, CA, US",
+      "platform": "eightfold",
+      "ats_id": "200071875",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557140508"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - AI Systems Architecture & Codesign",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200071875",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557140508",
+        "location": "Mountain View, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-18T22:31:54.027789Z",
+    "first_pending_at": 1797633114.0278022,
+    "last_progress_at": 1797633114.0278022,
+    "attempts_without_progress": 0
+  }
+}
