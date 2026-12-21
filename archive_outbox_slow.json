@@ -1,1 +1,37 @@
-{}
+{
+  "f41b61bf736b7d1a7e9e8ca87939983f26f33c36ecc2db579798942660f2de42": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - Algorithms for Inference Acceleration",
+      "location": "Mountain View, CA, US",
+      "platform": "eightfold",
+      "ats_id": "200072032",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557141678"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - Algorithms for Inference Acceleration",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200072032",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557141678",
+        "location": "Mountain View, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-21T16:31:53.677538Z",
+    "first_pending_at": 1797870713.677552,
+    "last_progress_at": 1797870713.677552,
+    "attempts_without_progress": 0
+  }
+}
