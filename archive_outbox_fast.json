@@ -1,1 +1,34 @@
-{}
+{
+  "8ed025e2e4c7bdbfde8d5ba69fc6fc50cfcd157243c2e4f2b6b554ceb5d2fe10": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Technical Marketing Engineer Intern, Physical AI - Summer 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2031675",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893399523589"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Technical Marketing Engineer Intern, Physical AI - Summer 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2031675",
+        "url": "https://nvidia.eightfold.ai/careers/job/893399523589",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-22T20:01:39.030129Z",
+    "first_pending_at": 1797969699.0301409,
+    "last_progress_at": 1797969699.0301409,
+    "attempts_without_progress": 0
+  }
+}
