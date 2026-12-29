@@ -1,1 +1,34 @@
-{}
+{
+  "b49d5486325b6f214d0802f1fa95c400b975f3b24fcdafb537dd511a2f7df11a": {
+    "record": {
+      "company": "NVIDIA",
+      "title": "Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027",
+      "location": "Santa Clara, CA, US",
+      "platform": "eightfold",
+      "ats_id": "JR2028152",
+      "requisition_id": "",
+      "url": "https://nvidia.eightfold.ai/careers/job/893398457088"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "NVIDIA",
+        "tier": "fast",
+        "platform": "eightfold",
+        "slug": "nvidia"
+      },
+      "job": {
+        "title": "Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027",
+        "company": "NVIDIA",
+        "ats_type": "eightfold",
+        "ats_id": "JR2028152",
+        "url": "https://nvidia.eightfold.ai/careers/job/893398457088",
+        "location": "Santa Clara, CA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-29T01:04:02.664839Z",
+    "first_pending_at": 1798506242.6648514,
+    "last_progress_at": 1798506242.6648514,
+    "attempts_without_progress": 0
+  }
+}
