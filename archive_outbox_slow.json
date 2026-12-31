@@ -1,1 +1,37 @@
-{}
+{
+  "913eecfc6880e953bc0afeac524587cd6d1b6d420e14b1fdb2b5c86b4261260a": {
+    "record": {
+      "company": "Microsoft",
+      "title": "Research Intern - Large Language Model Foundations",
+      "location": "Redmond, WA, US",
+      "platform": "eightfold",
+      "ats_id": "200072390",
+      "requisition_id": "",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557168603"
+    },
+    "retrieval_payload": {
+      "company": {
+        "name": "Microsoft",
+        "tier": "slow",
+        "platform": "eightfold",
+        "slug": "microsoft",
+        "base_url": "https://apply.careers.microsoft.com",
+        "domain": "microsoft.com",
+        "job_url_host": "https://jobs.careers.microsoft.com"
+      },
+      "job": {
+        "title": "Research Intern - Large Language Model Foundations",
+        "company": "Microsoft",
+        "ats_type": "eightfold",
+        "ats_id": "200072390",
+        "url": "https://jobs.careers.microsoft.com/careers/job/1970393557168603",
+        "location": "Redmond, WA, US",
+        "requisition_id": null
+      }
+    },
+    "observed_at": "2026-12-31T01:01:41.551284Z",
+    "first_pending_at": 1798678901.551298,
+    "last_progress_at": 1798678901.551298,
+    "attempts_without_progress": 0
+  }
+}
